@@ -1,1 +1,3 @@
 1. Martin Dittus, Giovanni Quattrone, and Licia Capra. 2016. **Analysing Volunteer Engagement in Humanitarian Mapping: Building Contributor Communities at Large Scale**. (CSCW '16). DOI: https://doi.org/10.1145/2818048.2819939
+
+1. Giovanni Quattrone, Martin Dittus, and Licia Capra. 2016. Exploring Maintenance Practices in Crowd-Mapping. (ACM HyperText '16). DOI: http://dx.doi.org/10.1145/2914586.2914621
