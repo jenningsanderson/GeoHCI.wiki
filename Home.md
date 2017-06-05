@@ -10,3 +10,5 @@ Including (but not limited to):
  - Methods
  - People
  - Other Projects
+
+... but that is just one potential definition, please feel free to add your own.
