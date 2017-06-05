@@ -11,4 +11,4 @@ Including (but not limited to):
  - People
  - Other Projects
 
-... but that is just one potential definition, please feel free to add your own.
+... but that is just one potential definition, you are encouraged to add your own.
